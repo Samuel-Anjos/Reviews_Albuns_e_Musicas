@@ -1,14 +1,3 @@
----
-blacknote_id: 51
-title: "Review #50 - Koloss"
-created_at: "2025-07-11 10:37:07"
-modified_at: "2025-07-11 10:41:15"
-favorite: false
-original_category_id: 0
-original_rank: 51
-original_theme: 0
-original_deleted: false
----
 # Review #50 - Koloss
 
 Meshuggah é pesado, é metal extremo, é revolucionário, a fama deles nem de longe reflete o impacto q esses caras tiveram no metal moderno atual, riffs pesados, compassos exóticos, gritos rasgantes e carisma explicam o q é esse colosso do metal.

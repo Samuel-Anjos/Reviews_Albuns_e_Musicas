@@ -1,14 +1,3 @@
----
-blacknote_id: 44
-title: "Review #43 - Purpose"
-created_at: "2024-08-30 21:18:41"
-modified_at: "2024-08-30 21:20:00"
-favorite: false
-original_category_id: 0
-original_rank: 44
-original_theme: 0
-original_deleted: false
----
 # Review #43 - Purpose
 
 Primeira vez ouvindo Justin sem ser baby ou sorry, (até eu descobri que tem sorry no álbum) e mds, que álbum bom de ouvir, diria até uma linha tênue entre good vibes e playlist de músicas da Tesoura de Ouro.

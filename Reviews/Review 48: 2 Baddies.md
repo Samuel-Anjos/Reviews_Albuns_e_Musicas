@@ -1,14 +1,3 @@
----
-blacknote_id: 49
-title: "Review #48 - 2 Baddies"
-created_at: "2025-07-11 10:31:25"
-modified_at: "2025-07-11 10:34:01"
-favorite: false
-original_category_id: 0
-original_rank: 49
-original_theme: 0
-original_deleted: false
----
 # Review #48 - 2 Baddies
 
 Depois de mt tempo sem fazer nd, finalmente voltando, espero fazer isso com mais frequência, no momento estou ouvindo mts coisas diferentes ent vai ser mais fácil e frequente.

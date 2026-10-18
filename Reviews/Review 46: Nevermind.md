@@ -1,14 +1,3 @@
----
-blacknote_id: 47
-title: "Review #46 - Nevermind"
-created_at: "2025-02-15 17:17:47"
-modified_at: "2025-02-15 17:20:42"
-favorite: false
-original_category_id: 0
-original_rank: 47
-original_theme: 0
-original_deleted: false
----
 # Review #46 - Nevermind
 
 Primeira review de um álbum do Nirvana. Tava na lista pra fazer a bastante tempo, e foi bom eu ter demorado, sinto que amadureci mais pra ouvir esse álbum com uma mente mais aberta. Bom, vamos lá avaliar o álbum mais famoso dessa gigante do grunge.

@@ -1,14 +1,3 @@
----
-blacknote_id: 46
-title: "Review #45 - whatever people say i am that's what i'm not"
-created_at: "2024-12-21 21:29:08"
-modified_at: "2024-12-21 21:31:10"
-favorite: false
-original_category_id: 0
-original_rank: 46
-original_theme: 0
-original_deleted: false
----
 # Review #45 - whatever people say i am that's what i'm not
 
 Voltei depois de muito tempo, tava meio preguiça/sem tempo pra fazer review ent fui deixando, mas vou tentar escrever com mais frequência e qm sabe zerar aquela lista de reviews pra fazer.

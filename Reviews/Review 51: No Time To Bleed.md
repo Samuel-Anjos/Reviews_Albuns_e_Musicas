@@ -1,14 +1,3 @@
----
-blacknote_id: 52
-title: "Review #51 - No Time to Bleed"
-created_at: "2026-10-18 14:37:53"
-modified_at: "2026-10-18 14:37:54"
-favorite: false
-original_category_id: 0
-original_rank: 52
-original_theme: 0
-original_deleted: false
----
 # Review #51 - No Time to Bleed
 
 Finalmente voltei pra mais uma review, e com um álbum que eu gosto bastante e me pergunto pq n fiz uma review dele antes. Por sinal, a primeira review que fiz foi do primeiro álbum deles, o The Cleansing, review essa q penso em refazer um dia.

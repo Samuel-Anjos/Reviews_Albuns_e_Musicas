@@ -1,14 +1,3 @@
----
-blacknote_id: 43
-title: "Review #42 - Led zepellin IV"
-created_at: "2024-08-30 21:16:07"
-modified_at: "2024-08-30 21:17:35"
-favorite: false
-original_category_id: 0
-original_rank: 43
-original_theme: 0
-original_deleted: false
----
 # Review #42 - Led zepellin IV
 
 Essa n é só a primeira vez que faço review do Led Zeppelin como também é a primeira vez que eu OUÇO Led Zeppelin, estou começando a explorar os rocks mais antigos e clássicos como Black Sabbath e os primeiros álbuns do metallica e esse é uma ótima porta de entrada.

@@ -1,14 +1,3 @@
----
-blacknote_id: 48
-title: "Review #47 - SOUR"
-created_at: "2025-02-15 17:21:20"
-modified_at: "2025-02-15 17:22:45"
-favorite: false
-original_category_id: 0
-original_rank: 48
-original_theme: 0
-original_deleted: false
----
 # Review #47 - SOUR
 
 Segundo review da Olivia, esse tem bem mais músicas "tristes" do que GUTS, achei que q atmosfera um pouco mais pesada, mesmo nas músicas mais animadas.

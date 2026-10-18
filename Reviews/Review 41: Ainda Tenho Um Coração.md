@@ -1,14 +1,3 @@
----
-blacknote_id: 42
-title: "Review #41 - Ainda tenho um coração"
-created_at: "2024-08-30 21:13:45"
-modified_at: "2024-08-30 21:15:22"
-favorite: false
-original_category_id: 0
-original_rank: 42
-original_theme: 0
-original_deleted: false
----
 # Review #41 - Ainda tenho um coração
 
 Um album relativamente curto e com faixas tanto reflexivas quanto leves, um bom mix diga-se de passagem, apesar de n ser meu estilo principal fui aberto pra ouvir.

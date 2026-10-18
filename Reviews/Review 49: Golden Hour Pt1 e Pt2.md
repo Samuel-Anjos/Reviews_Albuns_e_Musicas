@@ -1,14 +1,3 @@
----
-blacknote_id: 50
-title: "Review #49 - Golden Hour pt.1 e pt.2"
-created_at: "2025-07-11 10:34:48"
-modified_at: "2025-07-11 10:36:50"
-favorite: false
-original_category_id: 0
-original_rank: 50
-original_theme: 0
-original_deleted: false
----
 # Review #49 - Golden Hour pt.1 e pt.2
 
 Me aprofundando um pouco mais no mundo do Kpop, a um tempo atrás descobri o ATEEZ, um grupo que me surpreendeu positivamente por misturar estilos bem diferenciados em suas músicas. Estamos aqui então pra analisar esses dois EP's esperando a parte 3, que sai daqui uns 2 dias.
