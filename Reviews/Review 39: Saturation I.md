@@ -1,14 +1,3 @@
----
-blacknote_id: 40
-title: "Review #39 - Saturation I"
-created_at: "2024-08-30 21:09:48"
-modified_at: "2024-08-30 21:11:00"
-favorite: false
-original_category_id: 0
-original_rank: 40
-original_theme: 0
-original_deleted: false
----
 # Review #39 - Saturation I
 
 Mais uma review e mais um artista que eu n conhecia, vamos começar pelo fato de que pela capa eu achei que era um rapper só, mas depois de algumas faixas e pesquisas depois eu descobri que BROCKHAMPTON é uma boy band, e quanto tempo eu n ouço falar em boy band kkkkk
