@@ -1,14 +1,3 @@
----
-blacknote_id: 41
-title: "Review #40 - Evisceration plague"
-created_at: "2024-08-30 21:11:33"
-modified_at: "2024-08-30 21:13:15"
-favorite: false
-original_category_id: 0
-original_rank: 41
-original_theme: 0
-original_deleted: false
----
 # Review #40 - Evisceration plague
 
 Esse deve ser o meu álbum favorito de uma das minha bandas favoritas, quantas vezes eu ouvi essa obra-prima n tá escrito, agradeço a pessoa que escolheu o número desse álbum pra eu fazer essa review.

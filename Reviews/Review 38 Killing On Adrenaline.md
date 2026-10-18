@@ -1,14 +1,3 @@
----
-blacknote_id: 39
-title: "Review #38 - Killing on Adrenaline"
-created_at: "2024-08-30 21:07:34"
-modified_at: "2024-08-30 21:09:10"
-favorite: false
-original_category_id: 0
-original_rank: 39
-original_theme: 0
-original_deleted: false
----
 # Review #38 - Killing on Adrenaline
 
 Mais uma review do Dying Fetus, da primeira vez tinha sido do segundo álbum, o Destroy the Oposition, numa pegada muito política e falando das grandes massas, e pelo visto eles seguiram bem a linha desse álbum aqui, a sua estreia, que diga-se de passagem, muito certeira.
