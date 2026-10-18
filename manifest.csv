@@ -1,0 +1,53 @@
+﻿blacknote_id,filename,title,created_at,modified_at,content_characters,content_empty,favorite,original_deleted,content_sha256
+1,reviews/001-review-44-brat-deluxe-edition.md,Review #44 - Brat (deluxe edition),2024-08-24 16:44:56,2024-08-30 21:20:32,0,True,False,False,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+2,reviews/002-review-1-the-cleansing.md,Review #1 - The Cleansing,2024-08-30 19:07:28,2024-08-30 19:08:30,628,False,False,False,b4f8a19d1ec117f75de9e791ecae136967642a73ab26ba3fe5893beae58c4eb9
+3,reviews/003-review-2-chaos-horrific.md,Review #2 - Chaos Horrific,2024-08-30 19:28:33,2024-08-30 19:30:40,1393,False,False,False,418db81fd70f5ca9b47dbc047689bea30fb0a29cb7ee970451dd8376c0c14fde
+4,reviews/004-review-3-mesmerize.md,Review #3 - Mesmerize,2024-08-30 19:30:59,2024-08-30 19:32:21,1529,False,False,False,071fb7307596046776311ae086592f5c52890927cfeac18dad33895efb059d7b
+5,reviews/005-review-4-destroy-the-oposition.md,Review #4 - Destroy the oposition,2024-08-30 19:33:57,2024-08-30 19:35:22,1854,False,False,False,68a042d5577e4c334bcee321aee2dafda750905275e1b3bd08971fc71a91850b
+6,reviews/006-review-5-the-college-dropout.md,Review #5 - The College Dropout,2024-08-30 19:36:49,2024-08-30 19:38:34,1736,False,False,False,35f79fe149ae6ee0512c1c464cb8e260d6d53707bc6f77554c6ae7b9702f5cc5
+7,reviews/007-review-6-call-me-if-you-get-lost.md,Review #6 - CALL ME IF YOU GET LOST,2024-08-30 19:40:06,2024-08-30 19:40:59,745,False,False,False,337b7db1fb5ac572d741031d10c3f5635f6713804946f706886441b3918e34f0
+8,reviews/008-review-7-favourite-worst-nightmares.md,Review #7 - Favourite Worst Nightmares,2024-08-30 19:41:55,2024-08-30 19:43:14,1226,False,False,False,0f8a9010c5bc0ea31e40b8d209e516c22def7e53bef5dc1fc520525f577ff1d0
+9,reviews/009-review-8-urn.md,Review #8 - Urn,2024-08-30 19:46:10,2024-08-30 19:47:35,1734,False,False,False,3cd79fa41e85aa508fb758e52c7e21a159a8621283dc3a87af6d0af886e2277e
+10,reviews/010-review-9-4.md,Review #9 - 4,2024-08-30 20:05:13,2024-08-30 20:06:15,1205,False,False,False,68577647659f47c3faee13a4af08d9fc565ee2a96fe46b8f710de1a5e5fb086a
+11,reviews/011-review-10-dos-prédios-deluxe.md,Review #10 - Dos Prédios Deluxe,2024-08-30 20:06:41,2024-09-07 09:13:47,1460,False,False,False,27ca7924246e5229cb1ca80fdb0724ac264f3b318de6cea9668b4b45dc58687e
+12,reviews/012-review-11-starboy.md,Review #11 - Starboy,2024-08-30 20:08:21,2024-08-30 20:09:25,1225,False,False,False,adfe7f1d5106987a188c99757364f9bf000797fe68c4d9eab818d2446a48cf14
+13,reviews/013-review-12-little-boy-smilling.md,Review #12 - Little boy smilling,2024-08-30 20:10:28,2024-08-30 20:11:08,817,False,False,False,c7ca68bb8dc06ab02535631389847af4f5f8355facafce8ef4cd85b0cde5c427
+14,reviews/014-review-13-fine-line.md,Review #13 - Fine Line,2024-08-30 20:12:17,2024-08-30 20:13:15,1103,False,False,False,591108c17160c5313c13ce0c59dee751e1f75af203f3f24132ee331541eaf8c0
+15,reviews/015-review-14-hybrid-theory.md,Review #14 - Hybrid Theory,2024-08-30 20:13:56,2024-08-30 20:15:30,2019,False,False,False,10b11c6e90a4bff49ea520dec4cb9e779a7e04a8eb55da940c13f34be4554922
+16,reviews/016-review-15-appetite-for-destruction.md,Review #15 - Appetite for Destruction,2024-08-30 20:16:02,2024-08-30 20:17:09,1447,False,False,False,4aa2f4820af3dc317bec4b2937c03952f09af9f16c4fed158a492805f3f7df8b
+17,reviews/017-review-16-rust-in-peace.md,Review 16 - Rust In Peace,2024-08-30 20:17:48,2024-08-30 20:19:24,1629,False,False,False,fcab82032ef2ee7ca7ff438ddcf6efa727e2393fc1f8e964c26d822d027d5243
+18,reviews/018-review-17-planet-her.md,Review #17 - Planet her,2024-08-30 20:20:02,2024-08-30 20:21:20,1188,False,False,False,f8880568644d5875208c68629e5f6d9827fffefbfa736341205d8fdd4202308f
+19,reviews/019-review-18-the-great-chaos.md,Review #18 - The Great Chaos,2024-08-30 20:21:58,2024-08-30 20:24:25,1553,False,False,False,4c0fd51e87a5dde88e8261f7c35f0407d755547a3ae616e5a8040000306f2d20
+20,reviews/020-review-19-quadra.md,Review #19 - Quadra,2024-08-30 20:24:52,2024-08-30 20:26:50,2273,False,False,False,22b0244a99b70d2733f29422dc2810a859e8e8b1a7a55cb25a0cbb5f637d785f
+21,reviews/021-review-20-gallery-of-suicide.md,Review #20 - Gallery of suicide,2024-08-30 20:27:15,2024-08-30 20:29:28,2469,False,False,False,d1538fa89e1bb95b8766254752c425fb0d690e5d18684bec0481af356e2def6f
+22,reviews/022-review-21-a-fantastica-fabrica-de-cadaver.md,Review #21 A fantastica fabrica de cadaver,2024-08-30 20:30:05,2024-08-30 20:32:23,2626,False,False,False,3632f6f13eb5ef53723649e511137e92071fb3780e06b8f61924b89e6219417a
+23,reviews/023-review-22-eu-tive-um-sonho.md,Review #22 - EU TIVE UM SONHO,2024-08-30 20:33:41,2024-08-30 20:34:59,1034,False,False,False,926c0577fbd49055440171eb7187bbbce53dd1f1279093f6847e47796927e6ac
+24,reviews/024-review-23-madvillain.md,Review #23 - Madvillain,2024-08-30 20:36:00,2024-08-30 20:37:37,1291,False,False,False,5650fa47f843441d1634628580c12ceefaa1442bd3020bae347a2da913248a30
+25,reviews/025-review-24-melodrama.md,Review #24 - Melodrama,2024-08-30 20:38:54,2024-08-30 20:39:46,1210,False,False,False,06e8b8b78a67592b198ed929eeaf881832f4a0cc7a765dac30c6d1458a84e640
+26,reviews/026-review-25-the-eminem-show.md,Review #25 - The Eminem Show,2024-08-30 20:40:07,2024-08-30 20:41:20,1394,False,False,False,70be9b677bbc68edb6a45d495ae3425128ad884a3e8df3dc0e4c3d0c3524acf5
+27,reviews/027-review-26-the-chronic.md,Review #26 - The Chronic,2024-08-30 20:42:29,2024-08-30 20:43:22,976,False,False,False,eec60a0c9049681f67ba2471b32e5721753a527d9be04fa7d726aee4fc9a1312
+28,reviews/028-review-27-discovery.md,Review #27 - Discovery,2024-08-30 20:43:54,2024-08-30 20:45:28,1439,False,False,False,428439259035ca7201e8b213d5c9aebd4f7fb94376b6ba48fe48367445106ed5
+29,reviews/029-review-28-mr-morale-the-big-steppers.md,Review #28 - Mr. Morale & The Big Steppers,2024-08-30 20:46:10,2024-08-30 20:47:24,1404,False,False,False,a057a0fd22b89ce3bfb96f08fc869c2ebca2f4cc5ae62fa35b0490a49f1cddfc
+30,reviews/030-review-29-17.md,Review #29 - 17,2024-08-30 20:48:30,2024-08-30 20:49:14,801,False,False,False,06f06a117f53bd702228bc06ebbed2f322de36de986c269ef0cb9e601398d083
+31,reviews/031-review-30-guts.md,Review #30 - GUTS,2024-08-30 20:50:06,2024-08-30 20:51:39,1747,False,False,False,e10812ed3969f66628f26d34b8e1e630a20bc9442f0210e3b90ba7c9fab90ba9
+32,reviews/032-review-31-nada-como-um-dia-após-o-outro-dia.md,Review #31 - Nada Como um Dia Após o Outro Dia,2024-08-30 20:52:18,2024-08-30 20:53:53,1924,False,False,False,f23882866ed0365f5bff0c2a88bc85bcef8bfb62359d40851983d16510c2449b
+33,reviews/033-review-32-back-from-the-edge.md,Review #32 - Back From the Edge,2024-08-30 20:54:31,2024-08-30 20:55:20,1051,False,False,False,46565235b67ee84416c0214c5fc4821d0feec2e73b769267185f09d19f941c1c
+34,reviews/034-review-33-rima-após-a-morte.md,Review #33 - Rima Após a Morte,2024-08-30 20:55:48,2024-08-30 20:57:29,2319,False,False,False,e90df515c4aff8b9b80830ce303044fc30b0acec41386d18706d28ae1059ffba
+35,reviews/035-review-34-subverso.md,Review #34 - Subverso,2024-08-30 20:58:33,2024-08-30 21:00:02,1376,False,False,False,e86802e40ee9d8011cbbb27aaaebf463bcb430cb2d8562ee4180bc40cdcbbd13
+36,reviews/036-review-35-tec.md,Review #35 - TEC,2024-08-30 21:00:50,2024-08-30 21:02:16,1727,False,False,False,6d85c6537529e5f3f8a4ece39bdf5a4a3bea2a2ad6c074dba5d3ba183403a601
+37,reviews/037-review-36-illmatic.md,Review #36 - Illmatic,2024-08-30 21:02:46,2024-08-30 21:04:26,1944,False,False,False,7ef8818aba0b6fc3046cf7f3f5c5f72096331b19b4d6d464efdb68871e72e9bd
+38,reviews/038-review-37-adeus-tokyo-pt1-e-pt2.md,Review #37 - Adeus Tokyo pt1 e pt2,2024-08-30 21:05:23,2024-08-30 21:06:49,1592,False,False,False,5138b4983c95a44a7c628757a350b0d1f4520e912803bb88dff854743660bca4
+39,reviews/039-review-38-killing-on-adrenaline.md,Review #38 - Killing on Adrenaline,2024-08-30 21:07:34,2024-08-30 21:09:10,2188,False,False,False,6b927803e408d5787d5cd8d287e7986d45d45a602fa86e9b0b0bc3955671ccde
+40,reviews/040-review-39-saturation-i.md,Review #39 - Saturation I,2024-08-30 21:09:48,2024-08-30 21:11:00,1428,False,False,False,cdfa5648e086a851914dc20e5f1df0cafd8185f47eccf08e315974662d603e71
+41,reviews/041-review-40-evisceration-plague.md,Review #40 - Evisceration plague,2024-08-30 21:11:33,2024-08-30 21:13:15,1932,False,False,False,fcb910480119cf76a43c7c2026542e9f03a5a4f9c18c5a7516bd9a912d9de69d
+42,reviews/042-review-41-ainda-tenho-um-coração.md,Review #41 - Ainda tenho um coração,2024-08-30 21:13:45,2024-08-30 21:15:22,1566,False,False,False,68d57e252a4ba36e08d8c3d07b74239e1dc79614ae7b77fc025235ae78daf656
+43,reviews/043-review-42-led-zepellin-iv.md,Review #42 - Led zepellin IV,2024-08-30 21:16:07,2024-08-30 21:17:35,1812,False,False,False,7024f715eb8f36eaf09ec65653f52b0f1ea85d1643d8db95b78fd541807a2fe0
+44,reviews/044-review-43-purpose.md,Review #43 - Purpose,2024-08-30 21:18:41,2024-08-30 21:20:00,1257,False,False,False,4875b552a70270703b1620428a631150cfbd635a2572a47534ae899574a863a3
+45,reviews/045-review-44-brat-deluxe-edition-45.md,Review #44 - Brat (deluxe Edition),2024-08-30 21:21:06,2024-08-30 21:21:07,1349,False,False,False,7fb41a91260fdb6b4c41ced5957d0192865346ccaa8bf3a8e9407ab9b07ae2b6
+46,reviews/046-review-45-whatever-people-say-i-am-thats-what-im-not.md,Review #45 - whatever people say i am that's what i'm not,2024-12-21 21:29:08,2024-12-21 21:31:10,2281,False,False,False,a9a83d0a1466ef3d67babe54908eb46122f3a70e596f914dd31c731f426f43a2
+47,reviews/047-review-46-nevermind.md,Review #46 - Nevermind,2025-02-15 17:17:47,2025-02-15 17:20:42,2137,False,False,False,bbde115a08c5c06ca3b347e38dc1fc6a8a72d87a22568cab83864273938e5a8d
+48,reviews/048-review-47-sour.md,Review #47 - SOUR,2025-02-15 17:21:20,2025-02-15 17:22:45,1354,False,False,False,827303ff3136cc03d6e3393dacf0aca4c3bb308f5cd7bfec9dfeea3204fdbff6
+49,reviews/049-review-48-2-baddies.md,Review #48 - 2 Baddies,2025-07-11 10:31:25,2025-07-11 10:34:01,2039,False,False,False,c9fbf2764c5691e164090eb907f8a29ab6f4e62e0a62f449768b1e646f254e22
+50,reviews/050-review-49-golden-hour-pt1-e-pt2.md,Review #49 - Golden Hour pt.1 e pt.2,2025-07-11 10:34:48,2025-07-11 10:36:50,1972,False,False,False,72899f27c537854ee02f69d49f05eae081c7a9cf53d89e83f163fd415f59685c
+51,reviews/051-review-50-koloss.md,Review #50 - Koloss,2025-07-11 10:37:07,2025-07-11 10:41:15,2658,False,False,False,61cfda88f36ee177867a6fa417a499b51659473fc16b90b8b4e9bc919d6cb022
+52,reviews/052-review-51-no-time-to-bleed.md,Review #51 - No Time to Bleed,2026-10-18 14:37:53,2026-10-18 14:37:54,1971,False,False,False,147d138cb43a46ff3d40e82e7ea1adee73c66e63549dda16cb827513e1092650
