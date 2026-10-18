@@ -1,14 +1,3 @@
----
-blacknote_id: 29
-title: "Review #28 - Mr. Morale & The Big Steppers"
-created_at: "2024-08-30 20:46:10"
-modified_at: "2024-08-30 20:47:24"
-favorite: false
-original_category_id: 0
-original_rank: 29
-original_theme: 0
-original_deleted: false
----
 # Review #28 - Mr. Morale & The Big Steppers
 
 É a primeira vez que ouço qualquer projeto do kendrick, apesar de já conhecer ele, n era muito o que eu escutava na época, ent dei uma chance já que muita gente falava bem dele.

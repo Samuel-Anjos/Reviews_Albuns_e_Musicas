@@ -1,14 +1,3 @@
----
-blacknote_id: 28
-title: "Review #27 - Discovery"
-created_at: "2024-08-30 20:43:54"
-modified_at: "2024-08-30 20:45:28"
-favorite: false
-original_category_id: 0
-original_rank: 28
-original_theme: 0
-original_deleted: false
----
 # Review #27 - Discovery
 
 Essa review era pra sair ontem mas n saiu por motivos de pura preguiça.

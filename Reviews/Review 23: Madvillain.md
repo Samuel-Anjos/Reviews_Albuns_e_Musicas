@@ -1,14 +1,3 @@
----
-blacknote_id: 24
-title: "Review #23 - Madvillain"
-created_at: "2024-08-30 20:36:00"
-modified_at: "2024-08-30 20:37:37"
-favorite: false
-original_category_id: 0
-original_rank: 24
-original_theme: 0
-original_deleted: false
----
 # Review #23 - Madvillain
 
 Já tinha visto bastante pessoas falando que esse é álbum é bom, que esse álbum é um dos melhores de todos os tempos, influências e os caramba, ent fui ouvir pra ver como era essa brincadeira.

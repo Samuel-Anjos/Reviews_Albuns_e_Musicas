@@ -1,14 +1,3 @@
----
-blacknote_id: 20
-title: "Review #19 - Quadra"
-created_at: "2024-08-30 20:24:52"
-modified_at: "2024-08-30 20:26:50"
-favorite: false
-original_category_id: 0
-original_rank: 20
-original_theme: 0
-original_deleted: false
----
 # Review #19 - Quadra
 
 Esse era um álbum que fazia um certo tempo que eu queria ouvir, e que álbum pika, foi o primeiro projeto que eu ouvi com o derrick green nos vocais e é algo surreal o q esse cara canta, sem exagero.

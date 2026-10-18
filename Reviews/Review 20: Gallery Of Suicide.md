@@ -1,14 +1,3 @@
----
-blacknote_id: 21
-title: "Review #20 - Gallery of suicide"
-created_at: "2024-08-30 20:27:15"
-modified_at: "2024-08-30 20:29:28"
-favorite: false
-original_category_id: 0
-original_rank: 21
-original_theme: 0
-original_deleted: false
----
 # Review #20 - Gallery of suicide
 
 Poucos trabalhos do Cannibal Corpse me supreenderam tanto quanto Gallery of Suicide. A banda n é muito de inovar no som apesar de que quando inova, inova bem e os fã sempre acolhem as novas mudanças, porém esse é um projeto muito diferente de tudo que eles já produziram.

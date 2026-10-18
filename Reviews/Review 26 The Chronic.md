@@ -1,14 +1,3 @@
----
-blacknote_id: 27
-title: "Review #26 - The Chronic"
-created_at: "2024-08-30 20:42:29"
-modified_at: "2024-08-30 20:43:22"
-favorite: false
-original_category_id: 0
-original_rank: 27
-original_theme: 0
-original_deleted: false
----
 # Review #26 - The Chronic
 
 Um álbum bastante inovador no meio do Hip-Hop que ajudou a popularizar o gênero do Gangstar Rap, passa uma vibe de algo diferente mesmo, algo que n se ouve todo dia.

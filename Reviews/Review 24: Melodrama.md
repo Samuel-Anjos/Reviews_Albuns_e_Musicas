@@ -1,14 +1,3 @@
----
-blacknote_id: 25
-title: "Review #24 - Melodrama"
-created_at: "2024-08-30 20:38:54"
-modified_at: "2024-08-30 20:39:46"
-favorite: false
-original_category_id: 0
-original_rank: 25
-original_theme: 0
-original_deleted: false
----
 # Review #24 - Melodrama
 
 Esse era um album que eu n esperaria fzr uma review, mas gostei dela, a voz da lorde é extremamente suave e os beats que ela usa nas faixas são muito bem escolhidos.

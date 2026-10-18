@@ -1,14 +1,3 @@
----
-blacknote_id: 23
-title: "Review #22 - EU TIVE UM SONHO"
-created_at: "2024-08-30 20:33:41"
-modified_at: "2024-08-30 20:34:59"
-favorite: false
-original_category_id: 0
-original_rank: 23
-original_theme: 0
-original_deleted: false
----
 # Review #22 - EU TIVE UM SONHO
 
 Eu particularmente n ouço muito trap, o máximo que eu ouvia era a 30PRAUM, mas ontem eu tava num hype absurdo pra ouvir algo do estilo, ent busquei fontes confiáveis de recomendação (vulgo @souobizz).

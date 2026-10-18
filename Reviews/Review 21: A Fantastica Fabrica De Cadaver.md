@@ -1,14 +1,3 @@
----
-blacknote_id: 22
-title: "Review #21 A fantastica fabrica de cadaver"
-created_at: "2024-08-30 20:30:05"
-modified_at: "2024-08-30 20:32:23"
-favorite: false
-original_category_id: 0
-original_rank: 22
-original_theme: 0
-original_deleted: false
----
 # Review #21 A fantastica fabrica de cadaver
 
 Esse é um projeto bem maneiro, um pouco diferente do que imaginei quando o vi pela primeira vez e extremamente tocante, trás muita, MUITA mensagem e n é um álbum pra qualquer pessoa.
