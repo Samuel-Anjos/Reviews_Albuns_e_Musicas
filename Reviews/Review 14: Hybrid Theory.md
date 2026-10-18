@@ -1,14 +1,3 @@
----
-blacknote_id: 15
-title: "Review #14 - Hybrid Theory"
-created_at: "2024-08-30 20:13:56"
-modified_at: "2024-08-30 20:15:30"
-favorite: false
-original_category_id: 0
-original_rank: 15
-original_theme: 0
-original_deleted: false
----
 # Review #14 - Hybrid Theory
 
 Confesso que apesar desse álbum ser conhecidissimo, eu nunca tinha ouvido ele de ponta a ponta, pois bem, finalmente fiz isso e tenho apenas elogios pra fazer sobre essa OBRA DE ARTE em questão.

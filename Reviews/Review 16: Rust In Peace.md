@@ -1,14 +1,3 @@
----
-blacknote_id: 17
-title: "Review 16 - Rust In Peace"
-created_at: "2024-08-30 20:17:48"
-modified_at: "2024-08-30 20:19:24"
-favorite: false
-original_category_id: 0
-original_rank: 17
-original_theme: 0
-original_deleted: false
----
 # Review 16 - Rust In Peace
 
 Antes de começar eu queira deixar claro que quando eu comecei a ouvir eu achei a voz do dave uma verdadeira TORTURA e impossível alguém n achar isso, até quem é fã deve ter esse pensamento, mas com o tempo você se acostuma e até gosta da forma que ele canta.

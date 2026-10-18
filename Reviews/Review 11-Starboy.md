@@ -1,14 +1,3 @@
----
-blacknote_id: 12
-title: "Review #11 - Starboy"
-created_at: "2024-08-30 20:08:21"
-modified_at: "2024-08-30 20:09:25"
-favorite: false
-original_category_id: 0
-original_rank: 12
-original_theme: 0
-original_deleted: false
----
 # Review #11 - Starboy
 
 Antes de ouvir eu pensei que eu n ia gostar por ser "pop demais pra mim", mas pelo visto eu tava bem enganado, graças a Deus eu faço essas reviews pra achar uns pote de ouro como esse.

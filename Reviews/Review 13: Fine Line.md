@@ -1,14 +1,3 @@
----
-blacknote_id: 14
-title: "Review #13 - Fine Line"
-created_at: "2024-08-30 20:12:17"
-modified_at: "2024-08-30 20:13:15"
-favorite: false
-original_category_id: 0
-original_rank: 14
-original_theme: 0
-original_deleted: false
----
 # Review #13 - Fine Line
 
 Eu quando vi qual o álbum da vez imaginei que esse álbum fosse um álbum muito animado, muito mesmo, porém acabei me surpreendendo um pouco, as músicas são muito mais calmas e relaxantes e quebrou um pouco a minha expectativa e a visão que eu tinha do artista.

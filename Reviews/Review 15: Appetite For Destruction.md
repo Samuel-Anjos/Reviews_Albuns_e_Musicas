@@ -1,14 +1,3 @@
----
-blacknote_id: 16
-title: "Review #15 - Appetite for Destruction"
-created_at: "2024-08-30 20:16:02"
-modified_at: "2024-08-30 20:17:09"
-favorite: false
-original_category_id: 0
-original_rank: 16
-original_theme: 0
-original_deleted: false
----
 # Review #15 - Appetite for Destruction
 
 Antes de tudo, o slash é foda, n tem jeito, todo solo que esse cara faz, ele faz de forma impecável, já vi ele fazendo o solo de SWEET CHILD O' MINE no rock in rio e o cara, depois de anos faz de forma perfeita, eu me impressiono toda vez.

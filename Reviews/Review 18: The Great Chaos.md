@@ -1,14 +1,3 @@
----
-blacknote_id: 19
-title: "Review #18 - The Great Chaos"
-created_at: "2024-08-30 20:21:58"
-modified_at: "2024-08-30 20:24:25"
-favorite: false
-original_category_id: 0
-original_rank: 19
-original_theme: 0
-original_deleted: false
----
 # Review #18 - The Great Chaos
 
 Primeiro álbum do ken Carson que eu ouvi e tenho opiniões sobre ele.

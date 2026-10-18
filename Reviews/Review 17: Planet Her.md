@@ -1,14 +1,3 @@
----
-blacknote_id: 18
-title: "Review #17 - Planet her"
-created_at: "2024-08-30 20:20:02"
-modified_at: "2024-08-30 20:21:20"
-favorite: false
-original_category_id: 0
-original_rank: 18
-original_theme: 0
-original_deleted: false
----
 # Review #17 - Planet her
 
 Primeira experiência com qualquer coisa da doja cat, uma ótima primeira impressão.
