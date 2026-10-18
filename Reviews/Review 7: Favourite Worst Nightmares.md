@@ -1,14 +1,3 @@
----
-blacknote_id: 8
-title: "Review #7 - Favourite Worst Nightmares"
-created_at: "2024-08-30 19:41:55"
-modified_at: "2024-08-30 19:43:14"
-favorite: false
-original_category_id: 0
-original_rank: 8
-original_theme: 0
-original_deleted: false
----
 # Review #7 - Favourite Worst Nightmares
 
 Essa foi a minha primeira experiência com arctic monkeys e tenho que falar, um dos melhores álbuns que eu já ouvi, simplesmente sensacional, a voz de Alex Turner é agressiva/suave e essa dualidade me trás um certo conforto nas músicas.

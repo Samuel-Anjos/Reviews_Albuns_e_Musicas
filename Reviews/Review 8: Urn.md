@@ -1,14 +1,3 @@
----
-blacknote_id: 9
-title: "Review #8 - Urn"
-created_at: "2024-08-30 19:46:10"
-modified_at: "2024-08-30 19:47:35"
-favorite: false
-original_category_id: 0
-original_rank: 9
-original_theme: 0
-original_deleted: false
----
 # Review #8 - Urn
 
 Antes de ouvir esse álbum eu só tinha ouvido duas música do ne obliviscaris e foi ali que eu descobri o que era metal progressivo, confesso que estou meio na duvida se eles são death metal progressive ou black metal progressive ou só metal progressivo.

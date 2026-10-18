@@ -1,14 +1,3 @@
----
-blacknote_id: 11
-title: "Review #10 - Dos Prédios Deluxe"
-created_at: "2024-08-30 20:06:41"
-modified_at: "2024-09-07 09:13:47"
-favorite: false
-original_category_id: 0
-original_rank: 11
-original_theme: 0
-original_deleted: false
----
 # Review #10 - Dos Prédios Deluxe
 
 Fazia bastante tempo que eu n ouvia algum álbum de trap, essa foi minha primeira experiência com algo do veigh, eu genuinamente n sei se terei alguma outra experiência com algum outro álbum dele.

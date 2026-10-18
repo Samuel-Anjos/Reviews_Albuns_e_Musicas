@@ -1,14 +1,3 @@
----
-blacknote_id: 10
-title: "Review #9 - 4"
-created_at: "2024-08-30 20:05:13"
-modified_at: "2024-08-30 20:06:15"
-favorite: false
-original_category_id: 0
-original_rank: 10
-original_theme: 0
-original_deleted: false
----
 # Review #9 - 4
 
 Essa a primeira vez que eu ouço qualquer álbum da Beyoncé, na vdd é a primeira vez que eu ouvi mais de 3 músicas seguidas dela, mesmo n sendo muito interado na cena do pop, foi uma experiência legal ouvir algo que n é do meu ambito musical.
