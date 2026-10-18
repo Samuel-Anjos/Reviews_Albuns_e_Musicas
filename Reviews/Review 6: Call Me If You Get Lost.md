@@ -1,14 +1,3 @@
----
-blacknote_id: 7
-title: "Review #6 - CALL ME IF YOU GET LOST"
-created_at: "2024-08-30 19:40:06"
-modified_at: "2024-08-30 19:40:59"
-favorite: false
-original_category_id: 0
-original_rank: 7
-original_theme: 0
-original_deleted: false
----
 # Review #6 - CALL ME IF YOU GET LOST
 
 Eu já tinha ouvido igor e gostado bastante do álbum, eu n sei o que n me agradou nesse, realmente eu n consigo explicar, talvez n seja mt da minha zona de conforto, me senti meio sonolento durante todo o álbum.
