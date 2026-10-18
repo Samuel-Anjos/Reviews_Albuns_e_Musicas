@@ -1,14 +1,3 @@
----
-blacknote_id: 33
-title: "Review #32 - Back From the Edge"
-created_at: "2024-08-30 20:54:31"
-modified_at: "2024-08-30 20:55:20"
-favorite: false
-original_category_id: 0
-original_rank: 33
-original_theme: 0
-original_deleted: false
----
 # Review #32 - Back From the Edge
 
 Voltando com essa brincadeira depois de tanto tempo, minha semana foi corrida e também enrolei demais pra ouvir esse álbum, juntou uma coisa com a outra e acabou que fiquei um tempo sem fazer.

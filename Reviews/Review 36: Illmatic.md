@@ -1,14 +1,3 @@
----
-blacknote_id: 37
-title: "Review #36 - Illmatic"
-created_at: "2024-08-30 21:02:46"
-modified_at: "2024-08-30 21:04:26"
-favorite: false
-original_category_id: 0
-original_rank: 37
-original_theme: 0
-original_deleted: false
----
 # Review #36 - Illmatic
 
 Eu n tenho PALAVRAS pra descrever o que SENSACIONAL E MÁGICO é esse álbum, provavelmente eu vou esquecer de mt coisa que eu quero falar aqui pq são muitas mas vou tentar.

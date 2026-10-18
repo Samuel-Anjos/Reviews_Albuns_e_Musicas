@@ -1,14 +1,3 @@
----
-blacknote_id: 36
-title: "Review #35 - TEC"
-created_at: "2024-08-30 21:00:50"
-modified_at: "2024-08-30 21:02:16"
-favorite: false
-original_category_id: 0
-original_rank: 36
-original_theme: 0
-original_deleted: false
----
 # Review #35 - TEC
 
 Esse é a review 35, eu tinha colocado na ultima review (subverso do cianuretto) 33, e na vdd era 34, desculpem o erro, já está consertado a sequência.

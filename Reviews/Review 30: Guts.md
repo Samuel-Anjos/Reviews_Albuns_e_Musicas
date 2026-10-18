@@ -1,14 +1,3 @@
----
-blacknote_id: 31
-title: "Review #30 - GUTS"
-created_at: "2024-08-30 20:50:06"
-modified_at: "2024-08-30 20:51:39"
-favorite: false
-original_category_id: 0
-original_rank: 31
-original_theme: 0
-original_deleted: false
----
 # Review #30 - GUTS
 
 Primeira vez que ouço olivia rodrigo, essa por sinal foi uma recomendação da minha irmã por ser fã dela.

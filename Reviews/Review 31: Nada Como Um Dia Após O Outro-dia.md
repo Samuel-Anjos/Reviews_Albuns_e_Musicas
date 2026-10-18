@@ -1,14 +1,3 @@
----
-blacknote_id: 32
-title: "Review #31 - Nada Como um Dia Após o Outro Dia"
-created_at: "2024-08-30 20:52:18"
-modified_at: "2024-08-30 20:53:53"
-favorite: false
-original_category_id: 0
-original_rank: 32
-original_theme: 0
-original_deleted: false
----
 # Review #31 - Nada Como um Dia Após o Outro Dia
 
 Um álbum histórico, diga-se de passagem, um álbum magistral, na minha opinião, ouvir esse álbum e muito mais que só ouvir um álbum de música, é uma experiência, por toda a historia que o racionais representa, pras pessoas, pro rap nacional, pra tudo.

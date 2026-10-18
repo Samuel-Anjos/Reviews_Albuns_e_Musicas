@@ -1,14 +1,3 @@
----
-blacknote_id: 30
-title: "Review #29 - 17"
-created_at: "2024-08-30 20:48:30"
-modified_at: "2024-08-30 20:49:14"
-favorite: false
-original_category_id: 0
-original_rank: 30
-original_theme: 0
-original_deleted: false
----
 # Review #29 - 17
 
 Álbum que trás uma vibe bem da bad msm, sucesso no que ele se propõe, a explicação do álbum é bem válida porém da uma certa dó do cara, (deixando claro que n conheço nenhuma polêmica dele).

@@ -1,14 +1,3 @@
----
-blacknote_id: 34
-title: "Review #33 - Rima Após a Morte"
-created_at: "2024-08-30 20:55:48"
-modified_at: "2024-08-30 20:57:29"
-favorite: false
-original_category_id: 0
-original_rank: 34
-original_theme: 0
-original_deleted: false
----
 # Review #33 - Rima Após a Morte
 
 Recomendação de um cabeludo que é fã desse cara, acho que acabei me tornando um fã tbm, por toda sua plasticidade nas rimas e a métrica perfeita que ele usa, sempre trazendo reflexões sobre os mais diversos assuntos, sempre dando aquele pitada acida no nosso pensamento.

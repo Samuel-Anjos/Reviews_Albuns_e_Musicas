@@ -1,14 +1,3 @@
----
-blacknote_id: 38
-title: "Review #37 - Adeus Tokyo pt1 e pt2"
-created_at: "2024-08-30 21:05:23"
-modified_at: "2024-08-30 21:06:49"
-favorite: false
-original_category_id: 0
-original_rank: 38
-original_theme: 0
-original_deleted: false
----
 # Review #37 - Adeus Tokyo pt1 e pt2
 
 N conhecia o artista e achei que n ia gostar por n ser mt o meu estilo de música mas me surpreendi pela dinâmica das faixas, claro que os dois álbuns tem suas particularidade e vou falar o que achei de cada uma delas.
