@@ -1,15 +1,8 @@
----
-blacknote_id: 2
-title: "Review #1 - The Cleansing"
-created_at: "2024-08-30 19:07:28"
-modified_at: "2024-08-30 19:08:30"
-favorite: false
-original_category_id: 0
-original_rank: 2
-original_theme: 0
-original_deleted: false
----
 # Review #1 - The Cleansing
+
+### The cleansing - suicide silence 
+
+### Faixa Favorita: The Fallen
 
 Com certeza um dos meus álbuns favoritos de sempre, mitch lucker nesse album, principalmente nas faixas THE FALLEN e UNANSWERED é simplesmente matador, tanto os vocais scream quanto gutural.
 
