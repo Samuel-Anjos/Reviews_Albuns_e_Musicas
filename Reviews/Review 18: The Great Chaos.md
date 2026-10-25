@@ -1,5 +1,12 @@
 # Review #18 - The Great Chaos
 
+### The Great Chaos - Ken Carson
+
+### Faixa favorita - Rockstar Lifestyle
+
+![CAPA: The Great Chaos](../CAPAS/The%20Great%20Chaos.jpeg)
+---
+
 Primeiro álbum do ken Carson que eu ouvi e tenho opiniões sobre ele.
 
 Achei maneira a estética do álbum, esse dark vampiro é maneiro pra caramba, parece uma creepypasta mas com a luxuosidade do trap.

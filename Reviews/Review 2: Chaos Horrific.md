@@ -1,17 +1,13 @@
----
-blacknote_id: 3
-title: "Review #2 - Chaos Horrific"
-created_at: "2024-08-30 19:28:33"
-modified_at: "2024-08-30 19:30:40"
-favorite: false
-original_category_id: 0
-original_rank: 3
-original_theme: 0
-original_deleted: false
----
 # Review #2 - Chaos Horrific
 
-Eu acho impressionante o fato dessa banda ter 30 anos e mesmo assim continuarem plenos, fazendo o som deles, que é simplesmente perfeito, claro que sou suspeito pra falar pois é minha banda favorita, mas eu precisa expressar isso
+### Chaos Horrific - Cannibal Corpse
+
+### Faixa Favorita: Overlords of Violence
+
+![CAPA: Chaos Horrific](../CAPAS/Chaos%20Horrific.jpeg)
+---
+
+Eu acho impressionante o fato dessa banda ter 30 anos e mesmo assim continuarem plenos, fazendo o som deles, que é simplesmente perfeito, claro que sou suspeito pra falar pois é minha banda favorita, mas eu precisa expressar isso.
 
 Os dois singles pra promover o álbum são extremamente pesados, principalmente o riff de BLOOD BLIND, toda aquela atmosfera deixa vc maluco da cabeça. Já SUMMONED FOR SACRIFICE apesar de eu não achar o riff TÃO pesado quanto BLOOD BLIND, tem um clipe bem mais brutal.
 

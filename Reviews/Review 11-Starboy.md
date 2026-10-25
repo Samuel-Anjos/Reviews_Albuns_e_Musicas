@@ -1,5 +1,12 @@
 # Review #11 - Starboy
 
+### Starboy - The Weeknd
+
+### Faixa Favorita - Party Monster
+
+![CAPA: Starboy](../CAPAS/Starboy.jpeg)
+---
+
 Antes de ouvir eu pensei que eu n ia gostar por ser "pop demais pra mim", mas pelo visto eu tava bem enganado, graças a Deus eu faço essas reviews pra achar uns pote de ouro como esse.
 
 A primeira música que eu ouvi do the weeknd foi the hills, um puta hit dele, passou um tempo e ele lançou aquela pedrada que foi after hours e vi ele nas paradas de novo, foi estranho ver ele depois de muito tempo, mas fiquei feliz pq curto o estilo dele (de roupa no caso).

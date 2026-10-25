@@ -1,5 +1,12 @@
 # Review #5 - The College Dropout
 
+### The College Dropout - Kanye West
+
+### Faixa Favorita - Get Em High
+
+![CAPA: The College Dropout](../CAPAS/The%20College%20Dropout.jpeg)
+---
+
 É a primeira vez que eu ouço qualquer coisa do kanye west, e cara, perfeito, o álbum é muito bom, rimas inteligentes e outras coisas que me agradaram, vou pontuar aquilo que achei interessante no álbum (espero n esquecer de nada).
 
 A primeira coisa que tenho a falar são as letras geniais desse álbuns que são muito boas e dá uma sensação mt gostosa quando o rapper rima numa velocidade constante e sem parar, aconteceu varias vezes durante o álbum todo.
@@ -12,6 +19,4 @@ Me assustei de começo com LAST CALL, uma faixa de fucking 12 minutos e meio me 
 
 As escolhas de feat são muito boas, principalmente as do jay-z e do Twista que diga-se de passagem, que speed flow sinisto esse cara tem, sem condições.
 
-Resumindo, eu adorei o álbum, as escolhas de beats, de palavras, rimas e de feats fizeram eu baixar no minimo umas 4 músicas (muito difícilmente eu baixo música assim pq eu sempre esqueço, fico mais focado em analisar do que curtir o álbum), com certeza visitarei+
-
-Mais algum projeto do kanye, acho que tenho muita coisa nova para explorar sobre esse artista.
+Resumindo, eu adorei o álbum, as escolhas de beats, de palavras, rimas e de feats fizeram eu baixar no minimo umas 4 músicas (muito difícilmente eu baixo música assim pq eu sempre esqueço, fico mais focado em analisar do que curtir o álbum), com certeza visitarei mais algum projeto do kanye, acho que tenho muita coisa nova para explorar sobre esse artista.

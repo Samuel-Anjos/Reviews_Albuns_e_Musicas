@@ -1,5 +1,12 @@
 # Review #7 - Favourite Worst Nightmares
 
+### Favourite Worst Nightmares - Arctic Monkeys
+
+### Faixa Favorita - BRIANSTORM / TEDDY PICKER / D IS FOR DANGEROUS
+
+![CAPA: Favourite Worst Nightmares](../CAPAS/Favourite%20Worst%20Nightmares.jpeg)
+---
+
 Essa foi a minha primeira experiência com arctic monkeys e tenho que falar, um dos melhores álbuns que eu já ouvi, simplesmente sensacional, a voz de Alex Turner é agressiva/suave e essa dualidade me trás um certo conforto nas músicas.
 
 Eu coloquei três músicas favoritas, que no caso são as três primeiras pois eu n consegui me decidir entre elas, mas acho que se fosse pra decidir em questão de vida ou morte eu ficaria com TEDDY PICKER.

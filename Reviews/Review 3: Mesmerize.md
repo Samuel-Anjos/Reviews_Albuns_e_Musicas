@@ -1,17 +1,13 @@
----
-blacknote_id: 4
-title: "Review #3 - Mesmerize"
-created_at: "2024-08-30 19:30:59"
-modified_at: "2024-08-30 19:32:21"
-favorite: false
-original_category_id: 0
-original_rank: 4
-original_theme: 0
-original_deleted: false
----
 # Review #3 - Mesmerize
 
-SOAD é uma daquelas bandas únicas, que raramente se comparam com outras, no final, ngm consegue imitar o som deles, Mesmerize, na minha opinião é o álbum mais maduro da banda, onde as vozes de serj e daron tem uma sinergia expecional entre elas.
+### Mesmerize - System of a Down
+
+### Faixa Favorita - Question!
+
+![CAPA: Mesmerize](../CAPAS/Mesmerize.jpeg)
+---
+
+SOAD é uma daquelas bandas únicas, que raramente se comparam com outras, no final, ngm consegue imitar o som deles, Mesmerize, na minha opinião é o álbum mais maduro da banda, onde as vozes de Serj e Daron tem uma sinergia expecional entre elas.
 
 Deu pra ver claramente nesse álbum que Daron, apesar de ser a segunda voz, tem um protagonista acima do esperado. Eles pegaram tudo aquilo que aprenderam com a inexperiência e experimentação dos álbuns anteriores e surpreenderam com o projeto duplo (Mesmerize, Hipnotize).
 

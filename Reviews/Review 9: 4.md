@@ -1,5 +1,12 @@
 # Review #9 - 4
 
+### 4 - Beyoncé
+
+### Faixa Favorita - love On Top
+
+![CAPA: 4](../CAPAS/4.jpeg)
+---
+
 Essa a primeira vez que eu ouço qualquer álbum da Beyoncé, na vdd é a primeira vez que eu ouvi mais de 3 músicas seguidas dela, mesmo n sendo muito interado na cena do pop, foi uma experiência legal ouvir algo que n é do meu ambito musical.
 
 Desde já gostaria de falar que eu ouvi esse álbum meio sonolento ent espero que eu n fale abobrinhas nessa review.

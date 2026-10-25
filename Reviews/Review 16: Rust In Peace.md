@@ -1,5 +1,13 @@
 # Review 16 - Rust In Peace
 
+### Rust In Peace - Megadeth
+
+### Faixa favorita - Take no Prisioners
+
+![CAPA: Rust In Peace](../CAPAS/Rust%20In%20Peace.jpeg)
+---
+
+
 Antes de começar eu queira deixar claro que quando eu comecei a ouvir eu achei a voz do dave uma verdadeira TORTURA e impossível alguém n achar isso, até quem é fã deve ter esse pensamento, mas com o tempo você se acostuma e até gosta da forma que ele canta.
 
 E eu fico impressionado com o fato do dave conseguir cantar e tocar esses riffs e solos malucos ao mesmo tempo, acho que nem se eu tivesse 3 mãos eu conseguiria fazer isto.

@@ -1,5 +1,12 @@
 # Review #14 - Hybrid Theory
 
+### Hybrid Theory - Linkin Park
+
+### Faixa favorita - Crawling
+
+![CAPA: Hybrid Theory](../CAPAS/Hybrid%20Theory.jpeg)
+---
+
 Confesso que apesar desse álbum ser conhecidissimo, eu nunca tinha ouvido ele de ponta a ponta, pois bem, finalmente fiz isso e tenho apenas elogios pra fazer sobre essa OBRA DE ARTE em questão.
 
 A primeira coisa que eu queria falar é que a banda acertou em cheio em misturar gêneros tão distintos como o rap e rock (por isso o nome hybrid theory), principalmente mike shinoda que tem uma lirica excepcional junto com a voz angelical de chester pra criar esse contraste lindo.

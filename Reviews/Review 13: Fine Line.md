@@ -1,5 +1,12 @@
 # Review #13 - Fine Line
 
+### Fine Line - Harry Styles
+
+### Faixa Favorita - Golden
+
+![CAPA: Fine Line](../CAPAS/Fine%20Line.jpeg)
+---
+
 Eu quando vi qual o álbum da vez imaginei que esse álbum fosse um álbum muito animado, muito mesmo, porém acabei me surpreendendo um pouco, as músicas são muito mais calmas e relaxantes e quebrou um pouco a minha expectativa e a visão que eu tinha do artista.
 
 Gostei dos sons ambientais e sons de fundo das faixas, acho que enriqueceu bastante na produção. Eu só conhecia 2 músicas desse álbum que era GOLDEN que tinha visto o video clipe na tv, e a outra era WATERMELON SUGAR que é conhecidissima dele.

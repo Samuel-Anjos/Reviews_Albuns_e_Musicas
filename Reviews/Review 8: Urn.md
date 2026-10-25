@@ -1,5 +1,12 @@
 # Review #8 - Urn
 
+### Urn - Ne Obliviscaris
+
+### Faixa Favorita - Intra Venus
+
+![CAPA: Urn](../CAPAS/Urn.jpeg)
+---
+
 Antes de ouvir esse álbum eu só tinha ouvido duas música do ne obliviscaris e foi ali que eu descobri o que era metal progressivo, confesso que estou meio na duvida se eles são death metal progressive ou black metal progressive ou só metal progressivo.
 
 O álbum, apesar de ter só 6 faixas, ele tem 46 minutos de duração justamente por ser metal progressivo, tirando a parte 2 de Libera, a menor faixa tem 6 minutos e  38 segundo o que é bem típico desse gênero.

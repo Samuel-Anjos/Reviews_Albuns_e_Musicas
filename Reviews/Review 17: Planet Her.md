@@ -1,5 +1,13 @@
 # Review #17 - Planet her
 
+### Planet her - Doja cat
+
+### Faixa favorita - You Right
+
+![CAPA: Planet her](../CAPAS/Planet%20her.jpeg)
+---
+
+
 Primeira experiência com qualquer coisa da doja cat, uma ótima primeira impressão.
 
 Cara, que sensação gostosa de ouvir esse álbum, tem álbuns que eu ouço no modo mais sonolento possível, mas esse foi diferente, decidi abordar de uma forma diferente assim como eu tenho feito nas ultimas reviews que é ouvir para me divertir e n com uma visão crítica.
