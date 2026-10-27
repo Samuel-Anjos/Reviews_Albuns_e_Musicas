@@ -1,8 +1,16 @@
 # Review #39 - Saturation I
 
-Mais uma review e mais um artista que eu n conhecia, vamos começar pelo fato de que pela capa eu achei que era um rapper só, mas depois de algumas faixas e pesquisas depois eu descobri que BROCKHAMPTON é uma boy band, e quanto tempo eu n ouço falar em boy band kkkkk
+### Saturation I - BROCKHAMPTON
 
-Juro que eu achei que era um cara ou no máximo 2 que faziam todas as vozes que ouvimos no álbum mas eu deveria ter pensado nessa opção de ser várias pessoas, fui juvenil aqui
+### Faixa favorita - STAR
+
+![CAPA: Saturation I](../CAPAS/Saturation%20I.jpeg)
+---
+
+
+Mais uma review e mais um artista que eu n conhecia, vamos começar pelo fato de que pela capa eu achei que era um rapper só, mas depois de algumas faixas e pesquisas depois eu descobri que BROCKHAMPTON é uma boy band, e quanto tempo eu n ouço falar em boy band kkkkk.
+
+Juro que eu achei que era um cara ou no máximo 2 que faziam todas as vozes que ouvimos no álbum mas eu deveria ter pensado nessa opção de ser várias pessoas, fui juvenil aqui.
 
 Já vou falar o que eu achei como um todo, esse álbum parece uma roda gigante, tem muitos altos e baixos, muitas pedradas porém outras que n consigo simpatizar, mas vou dar uns desconto aos caras por terem gravado isso aqui em 3 semanas em meia.
 

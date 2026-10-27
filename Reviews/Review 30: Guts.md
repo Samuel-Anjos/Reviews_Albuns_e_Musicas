@@ -1,5 +1,12 @@
 # Review #30 - GUTS
 
+### GUTS - Olivia Rodrigo
+
+### Faixa favorita - Ballad of a homeschooled girl
+
+![CAPA: GUTS](../CAPAS/GUTS.jpeg)
+---
+
 Primeira vez que ouço olivia rodrigo, essa por sinal foi uma recomendação da minha irmã por ser fã dela.
 
 Tenho que admitir que ele tem o molho, sabe fazer um vocal harmônico muito bonito e gostei das faixas, as vezes até esqueço que olivia rodrigo é pop-rock, tem alguns elementos de banda como a bateria e baixo bem presentes nas músicas.

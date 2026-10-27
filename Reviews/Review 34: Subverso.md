@@ -1,5 +1,12 @@
 # Review #34 - Subverso
 
+### Subverso - Cianuretto
+
+### Faixa favorita - Liminar
+
+![CAPA: Subverso](../CAPAS/Subverso.jpeg)
+---
+
 Primeira review de um EP, 4 faixas e um estilo que eu n escuto com muita frequência e que me surpreendeu positivamente, essa banda é do DF, com influências do rock alternativo, shoegaze e rock indie.
 
 Muito interessante a temática das letras das músicas pois sempre levam essa questão existencial e querer pertencer a algo, temática que se estende a todo EP e provavelmente vai se extender pelos próximos projetos já que essa é a proposta da banda.

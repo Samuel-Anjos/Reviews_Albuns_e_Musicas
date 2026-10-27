@@ -1,5 +1,12 @@
 # Review #35 - TEC
 
+### TEC - Lil Tecca
+
+### Faixa favorita - HVN ON EARTH (with kodak Black)
+
+![CAPA: TEC](../CAPAS/TEC.jpeg)
+---
+
 Esse é a review 35, eu tinha colocado na ultima review (subverso do cianuretto) 33, e na vdd era 34, desculpem o erro, já está consertado a sequência.
 
 aliás, estou pensando em mudar o título já que músicas já fazem parte de reviews, tenho medo de fzr isso e perder o molho que teve nas últimas 34, como se fosse uma nova era, enfim, pensarei melhor sobre isso depois.

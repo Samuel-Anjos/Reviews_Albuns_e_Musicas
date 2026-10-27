@@ -1,5 +1,12 @@
 # Review #19 - Quadra
 
+### Quadra - Sepultura
+
+### Faixa favorita - Isolation
+
+![CAPA: Quadra](../CAPAS/Quadra.jpeg)
+---
+
 Esse era um álbum que fazia um certo tempo que eu queria ouvir, e que álbum pika, foi o primeiro projeto que eu ouvi com o derrick green nos vocais e é algo surreal o q esse cara canta, sem exagero.
 
 A músicalidade do sepultura é bizarra, os cara sabem ser originais o eloy casagrande faz um trabalho de gênio na bateria, n é a toa que ele é um dos bateristas mais reconhecidos e talentosos do cenário.

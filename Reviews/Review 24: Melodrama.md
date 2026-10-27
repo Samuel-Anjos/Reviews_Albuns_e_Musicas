@@ -1,5 +1,13 @@
 # Review #24 - Melodrama
 
+### Melodrama - Lorde
+
+### Faixa favorita - Green Light
+
+![CAPA: Melodrama](../CAPAS/Melodrama.jpeg)
+---
+
+
 Esse era um album que eu n esperaria fzr uma review, mas gostei dela, a voz da lorde é extremamente suave e os beats que ela usa nas faixas são muito bem escolhidos.
 
 Gostei bastante tbm da adição do piano nas música e alguns sons isolados que foram colocados no fundo como sintetizadores em HARD FELLINGS/LOVELESS.

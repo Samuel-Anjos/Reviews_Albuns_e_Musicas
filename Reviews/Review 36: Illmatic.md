@@ -1,5 +1,12 @@
 # Review #36 - Illmatic
 
+### Illmatic - Nas
+
+### Faixa favorita - Life's a Bitch (feat. Az & Olu Dara)
+
+![CAPA: Illmatic](../CAPAS/Illmatic.jpeg)
+---
+
 Eu n tenho PALAVRAS pra descrever o que SENSACIONAL E MÁGICO é esse álbum, provavelmente eu vou esquecer de mt coisa que eu quero falar aqui pq são muitas mas vou tentar.
 
 Primeiro, por muitos esse álbum é considerado a Bíblia do hip-hop e n é NENHUM absurdo essa frase, faz muito sentido todas as milhões de mensagens que essa obra-prima traz junto com o peso do nome Nas logo nos seus anos iniciais contribuem muito pra essa afirmação ser verdadeira

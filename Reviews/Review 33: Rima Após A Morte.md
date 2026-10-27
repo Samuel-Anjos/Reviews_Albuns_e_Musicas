@@ -1,5 +1,12 @@
 # Review #33 - Rima Após a Morte
 
+### Rima Após a Morte - Fabio Brazza
+
+### Faixa favorita - As Flores e o Louco
+
+![CAPA: Rima Após a Morte](../CAPAS/Rima%20Após%20a%20Morte.jpeg)
+---
+
 Recomendação de um cabeludo que é fã desse cara, acho que acabei me tornando um fã tbm, por toda sua plasticidade nas rimas e a métrica perfeita que ele usa, sempre trazendo reflexões sobre os mais diversos assuntos, sempre dando aquele pitada acida no nosso pensamento.
 
 N digo que sou um GRANDE FÃ ainda pq n ouvi todos os álbuns, mas ele é um dos grandes letristas do rap, trás a poesia junto com ele, faz com que as suas rimas sejam lindas de se ouvir, carregando uma pá de mensagens.

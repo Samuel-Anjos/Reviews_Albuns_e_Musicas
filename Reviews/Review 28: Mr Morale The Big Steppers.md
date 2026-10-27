@@ -1,5 +1,12 @@
 # Review #28 - Mr. Morale & The Big Steppers
 
+### Mr. Morale & The Big Steppers - Kendrick Lamar
+
+### Faixa favorita - N95
+
+![CAPA: Mr. Morale & The Big Steppers](../CAPAS/Mr.%20Morale%20&%20The%20Big%20Steppers.jpeg)
+---
+
 É a primeira vez que ouço qualquer projeto do kendrick, apesar de já conhecer ele, n era muito o que eu escutava na época, ent dei uma chance já que muita gente falava bem dele.
 
 Esse é um álbum bem pessoal dele, assuntos como problemas com o pai, infância, adoração a celebridades dentre outros assuntos estão presentes e muito bem encaixados por sinal, n sei se ele estava em algum momento de introspecção quando decidiu fazer isso mas ficou muito bom.

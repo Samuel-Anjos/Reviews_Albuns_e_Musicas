@@ -1,4 +1,11 @@
-# Review #21 A fantastica fabrica de cadaver
+# Review #21 A Fantastica Fabrica de Cadaver
+
+### A Cantastica Fabrica de Cadaver - Eduardo Taddeo
+
+### Faixa favorita - Substância Venenosa
+
+![CAPA: A fantastica fabrica de cadaver](../CAPAS/A%20fantástica%20fábrica%20de%20cadaver.jpeg)
+---
 
 Esse é um projeto bem maneiro, um pouco diferente do que imaginei quando o vi pela primeira vez e extremamente tocante, trás muita, MUITA mensagem e n é um álbum pra qualquer pessoa.
 

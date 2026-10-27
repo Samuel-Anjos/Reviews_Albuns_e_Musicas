@@ -1,5 +1,13 @@
 # Review #38 - Killing on Adrenaline
 
+### Killing On Adrenaline - Dying Fetus
+
+### Faixa favorita - Killing On Adrenaline
+
+![CAPA: Killing On Adrenaline](../CAPAS/Killing%20On%20Adrenaline.jpeg)
+---
+
+
 Mais uma review do Dying Fetus, da primeira vez tinha sido do segundo álbum, o Destroy the Oposition, numa pegada muito política e falando das grandes massas, e pelo visto eles seguiram bem a linha desse álbum aqui, a sua estreia, que diga-se de passagem, muito certeira.
 
 Só uma curiosidade, essa banda n tem o costume de lançar álbum com muitas faixas, a banda tem em média umas 8 por álbum, o que é bem pouco, porém é compensada com a duração e a qualidade que elas tem.

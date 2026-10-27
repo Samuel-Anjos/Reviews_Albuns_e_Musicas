@@ -1,5 +1,12 @@
 # Review #27 - Discovery
 
+### Discovery - Daft Punk
+
+### Faixa favorita - Short Circuit
+
+![CAPA: Discovery](../CAPAS/Discovery.jpeg)
+---
+
 Essa review era pra sair ontem mas n saiu por motivos de pura preguiça.
 
 Esse álbum foi bem diferente do que eu esperava, eu n conhecia daft punk, na verdade eu já tinha visto a dupla, como era o visual deles e tals mas nunca tinha ouvido nada do sons deles.

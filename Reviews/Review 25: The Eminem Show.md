@@ -1,5 +1,13 @@
 # Review #25 - The Eminem Show
 
+### The Eminem Show - Eminem
+
+### Faixa favorita - Without Me
+
+![CAPA: The Eminem Show](../CAPAS/The%20Eminem%20Show.jpeg)
+---
+
+
 Cara, como eu adorei esse álbum com todas as minha forças, puta álbum foda, as escolhas de beats, as rimas, tudo nesse álbum é perfeito, não a toa ganhou uma porrada de prêmios como o Grammy de 2002 na categoria melhor álbum de Hip-Hop.
 
 Já vou direto falando minhas faixas favoritas: WHITE AMERICA, BUSINESS, SOLDIER, WITHOUT ME, SUPERMAN e TILL I COLAPSE, além de outras faixas que n foram minhas faixas favoritas mas que também me agradaram e muito.

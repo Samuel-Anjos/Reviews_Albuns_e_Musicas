@@ -1,12 +1,17 @@
 # Review #31 - Nada Como um Dia Após o Outro Dia
 
+### Nada Como um Dia Após o Outro Dia - Racionais MC's
+
+### Faixa favorita - (Não decidida)
+
+![CAPA: Nada Como um Dia Após o Outro Dia](../CAPAS/Nada%20Como%20um%20Dia%20Após%20o%20Outro%20Dia.jpeg)
+---
+
 Um álbum histórico, diga-se de passagem, um álbum magistral, na minha opinião, ouvir esse álbum e muito mais que só ouvir um álbum de música, é uma experiência, por toda a historia que o racionais representa, pras pessoas, pro rap nacional, pra tudo.
 
 Confesso que quando peguei pra ouvir o álbum inteiro eu já conhecia mais da metade das músicas, incluindo saber as letras e afins, racionais foi o grupo que me introduziu no rap, n só nacional mas internacional também, já conhecia algumas figuras de fora mas nenhuma eu era fã.
 
-Eu disse que o ato de ouvir esse álbum é muito mais uma experiência por que existem algumas faixas que n são verdadeiramente "músicas", algumas intros como FONE e a intro de VIDA LOKA, além da história de 12 DE OUTUBRO contada pelo brown te prendem de forma absurda+
-
-E criam uma ambientação que te puxam pra dentro daquela história.
+Eu disse que o ato de ouvir esse álbum é muito mais uma experiência por que existem algumas faixas que n são verdadeiramente "músicas", algumas intros como FONE e a intro de VIDA LOKA, além da história de 12 DE OUTUBRO contada pelo brown te prendem de forma absurda e criam uma ambientação que te puxam pra dentro daquela história.
 
 Além de todas as mensagens que esses caras trazem nas suas músicas que fazem você refletir, rap de sociedade é pra vc refletir, como diria Eduardo Taddeo do Facção Central "não faço rap pra c#zão balançar o rabo".
 

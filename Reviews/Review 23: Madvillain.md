@@ -1,5 +1,12 @@
 # Review #23 - Madvillain
 
+### Madvillain - madvillain, madlib, MF DOOM
+
+### Faixa favorita - Meat Grinder
+
+![CAPA: Madvillain](../CAPAS/Madvillain.jpeg)
+---
+
 Já tinha visto bastante pessoas falando que esse é álbum é bom, que esse álbum é um dos melhores de todos os tempos, influências e os caramba, ent fui ouvir pra ver como era essa brincadeira.
 
 De começo achei engraçado pelo fato de ser um tema de super vilão pique serie/desenho anos 80 que tinha esses narradores com essas vozes anunciando os herois, achei maneirinho que a estética e o tema seria essa.

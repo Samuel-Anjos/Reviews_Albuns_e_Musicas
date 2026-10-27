@@ -1,5 +1,12 @@
 # Review #26 - The Chronic
 
+### The Chronic - Dr. Dre
+
+### Faixa favorita - Nuthin' But A "G" Thang
+
+![CAPA: The Chronic](../CAPAS/The%20Chronic.jpeg)
+---
+
 Um álbum bastante inovador no meio do Hip-Hop que ajudou a popularizar o gênero do Gangstar Rap, passa uma vibe de algo diferente mesmo, algo que n se ouve todo dia.
 
 Algumas participações nessa obra foram muito bem encaixadas como a do Snoop Dogg na maioria das faixas, acho que isso ajudou a deixar snoop famoso, além de ter lançado a carreira de outros rappers como Warren G, Nate Dogg, dentre outros.

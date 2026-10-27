@@ -1,4 +1,11 @@
-# Review #20 - Gallery of suicide
+# Review #20 - Gallery of Suicide
+
+### Gallery of Suicide - Cannibal Corpse
+
+### Faixa favorita - Gallery of Suicide
+
+![CAPA: Gallery of suicide](../CAPAS/Gallery%20of%20Suicide.jpeg)
+---
 
 Poucos trabalhos do Cannibal Corpse me supreenderam tanto quanto Gallery of Suicide. A banda n é muito de inovar no som apesar de que quando inova, inova bem e os fã sempre acolhem as novas mudanças, porém esse é um projeto muito diferente de tudo que eles já produziram.
 

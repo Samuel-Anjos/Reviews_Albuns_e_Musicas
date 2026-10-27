@@ -1,5 +1,12 @@
 # Review #22 - EU TIVE UM SONHO
 
+### EU TIVE UM SONHO - Tchelo Rodrigues
+
+### Faixa favorita - E é assim que se faz trap
+
+![CAPA: EU TIVE UM SONHO](../CAPAS/EU%20TIVE%20UM%20SONHO.jpeg)
+---
+
 Eu particularmente n ouço muito trap, o máximo que eu ouvia era a 30PRAUM, mas ontem eu tava num hype absurdo pra ouvir algo do estilo, ent busquei fontes confiáveis de recomendação (vulgo @souobizz).
 
 Outra pessoa que me recomendou esse álbum foi o @chrxmehearts7vn, thanks boy.

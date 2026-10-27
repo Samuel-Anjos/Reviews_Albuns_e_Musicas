@@ -1,4 +1,14 @@
-# Review #37 - Adeus Tokyo pt1 e pt2
+# Review #37 - Adeus Tokyo Part I / Adeus Tokyo Part II
+
+### Adeus Tokyo Part I  /  Adeus Tokyo Part II - Japa
+
+### Faixa favorita Part I - Prada
+
+### Faixa favorita Part II - VVS
+
+![CAPA: Adeus Tokyo Part I](../CAPAS/Adeus%20Tokyo%20Part%20I.jpeg)
+![CAPA: Adeus Tokyo Part II](../CAPAS/Adeus%20Tokyo%20Part%20II.jpeg)
+---
 
 N conhecia o artista e achei que n ia gostar por n ser mt o meu estilo de música mas me surpreendi pela dinâmica das faixas, claro que os dois álbuns tem suas particularidade e vou falar o que achei de cada uma delas.
 
