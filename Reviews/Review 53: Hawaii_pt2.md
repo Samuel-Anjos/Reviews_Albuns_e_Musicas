@@ -4,7 +4,7 @@
 
 ### Faixa Favorita - Dream Sweet in Sea Major
 
-![CAPA: Hawaii - PART II](../CAPAS/Hawaii%20-%20PART%20II.jpeg)
+![CAPA: Hawaii - PART II](../CAPAS/Hawaii%20-%20PART%20II.png)
 ---
 
 Miracle Musical pelo que pesquisei é um projeto criado por membros da banda tally hall enquanto estavam em período de hiato. A primeira vista achei que era um compilado de músicas antigas, mas descobri do que se tratava só após pesquisar sobre.
