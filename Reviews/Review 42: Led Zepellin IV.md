@@ -1,5 +1,12 @@
 # Review #42 - Led zepellin IV
 
+### Led zepellin IV - Led Zepellin
+
+### Faixa favorita - Black Dog
+
+![CAPA: Led zepellin IV](../CAPAS/Led%20Zeppelin%20-%20IV%20(remaster).jpeg)
+---
+
 Essa n é só a primeira vez que faço review do Led Zeppelin como também é a primeira vez que eu OUÇO Led Zeppelin, estou começando a explorar os rocks mais antigos e clássicos como Black Sabbath e os primeiros álbuns do metallica e esse é uma ótima porta de entrada.
 
 Bom, a primeira coisa a se perceber é o alto astral das músicas, provavelmente é só eu mas me causa estranhamento, isso se dê talvez pelo fato de escutar muitas coisas agressivas e graves, mas me encantei já de cara com a primeira faixa

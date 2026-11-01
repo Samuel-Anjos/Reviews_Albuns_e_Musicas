@@ -1,5 +1,12 @@
 # Review #43 - Purpose
 
+### Purpose - Justin Bieber
+
+### Faixa Favorita - Love Yourself
+
+![CAPA: Purpose](../CAPAS/Purpose.jpeg)
+---
+
 Primeira vez ouvindo Justin sem ser baby ou sorry, (até eu descobri que tem sorry no álbum) e mds, que álbum bom de ouvir, diria até uma linha tênue entre good vibes e playlist de músicas da Tesoura de Ouro.
 
 Já vou pular direto pras faixas, set list tá ai, eu ouvi a versão deluxe que tem 18 e n 13 faixas mas n importa muito, a primeira metade do álbum é MUITO FORTE, pega de forma positiva. Quase n consegui me decidir sobre a faixa favorita mas LOVE YOURSELF é forte candidata.

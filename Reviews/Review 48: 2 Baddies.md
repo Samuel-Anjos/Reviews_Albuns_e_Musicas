@@ -1,5 +1,12 @@
 # Review #48 - 2 Baddies
 
+### 2 Baddies - NCT 127
+
+### Faixa Favorita - 2 Baddies
+
+![CAPA: 2 Baddies](../CAPAS/2%20Baddies.jpeg)
+---
+
 Depois de mt tempo sem fazer nd, finalmente voltando, espero fazer isso com mais frequência, no momento estou ouvindo mts coisas diferentes ent vai ser mais fácil e frequente.
 
 Quando conheci o NCT, foi uma das paradas bem diferentes que eu já vi, primeiro que não tem limite de membro, atualmente deve ter uns 23, e também e dividido em sub-unidades, NCT U, NCT DREAM, NCT WISH, WayV, NCT DoJaeJung, e NCT 127 que é o que vou falar agora.

@@ -15,7 +15,7 @@ Tirando aquela serie podre que ele fez eu curto bastante as influencias que ele 
 
 Falando do starboy agr, gostei da grande maioria das músicas, os graves são extremamente lindos no fundo e as melodias são lindas também.
 
-Minha músicas favoritas são PARTY MONSTER, FALSE ALARM ( tirando o refrão), LIFE ORDINARY e DIE FOR YOU. Eu n conheço o make off dele, provavelmente ele deve escrever as próprias músicas, e se for isso msm, ele sb mt fazer música e um marketing mt brm feito.
+Minha músicas favoritas são PARTY MONSTER, FALSE ALARM ( tirando o refrão), LIFE ORDINARY e DIE FOR YOU. Eu n conheço o make off dele, provavelmente ele deve escrever as próprias músicas, e se for isso msm, ele sb mt fazer música e um marketing mt bem feito.
 
 Resumindo tudo, adorei o álbum, caso alguma outra review dele aprecer aqui, PROVAVELMENTE vai ser beauty behind the madness mas n tenho ctz ainda. Ouçam, apesar de ser longo (1h e 8 min) vale a pena demais.
 

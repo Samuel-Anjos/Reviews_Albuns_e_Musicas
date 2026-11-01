@@ -14,7 +14,7 @@ N conhecia o artista e achei que n ia gostar por n ser mt o meu estilo de músic
 
 A parte 1 é BEEEM mais lenta que a 2 e também com muito mais grave que a parte 2, a 2 em especifico teve uma produção bem mais limpa, com menos camada que a 1, o que faz com que dê pra entender bem mais as letras do segundo.
 
-Apesar desse motivo eu gostei bem mais da parte 1 n só por isso mas tbm pelo fato das letras serem bem mais variadas do que o 2, que se repetem bastante durante o álbum
+Apesar desse motivo eu gostei bem mais da parte 1 n só por isso mas tbm pelo fato das letras serem bem mais variadas do que o 2, que se repetem bastante durante o álbum.
 
 Faixas favoritas do 1: OSAKA, HIGH, SPIKE LEE, QUEM É QUEM e PRADA, essa última sendo a MELHOR faixa do álbum de longe, parece que ela tem uma vibe diferente das outras e o refrão gruda muito na mente, muito diferenciada essa faixa
 

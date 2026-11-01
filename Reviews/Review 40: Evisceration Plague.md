@@ -1,4 +1,11 @@
-# Review #40 - Evisceration plague
+# Review #40 - Evisceration Plague
+
+### Evisceration Plague - Cannibal Corpse
+
+### Faixa favorita - Unnatural
+
+![CAPA: Evisceration plague](../CAPAS/Evisceration%20Plague.jpeg)
+---
 
 Esse deve ser o meu álbum favorito de uma das minha bandas favoritas, quantas vezes eu ouvi essa obra-prima n tá escrito, agradeço a pessoa que escolheu o número desse álbum pra eu fazer essa review.
 

@@ -1,5 +1,12 @@
 # Review #46 - Nevermind
 
+### Nevermind - Nirvana
+
+### Faixa Favorita - Come As You Are
+
+![CAPA: Nevermind](../CAPAS/Nevermind.jpeg)
+---
+
 Primeira review de um álbum do Nirvana. Tava na lista pra fazer a bastante tempo, e foi bom eu ter demorado, sinto que amadureci mais pra ouvir esse álbum com uma mente mais aberta. Bom, vamos lá avaliar o álbum mais famoso dessa gigante do grunge.
 
 

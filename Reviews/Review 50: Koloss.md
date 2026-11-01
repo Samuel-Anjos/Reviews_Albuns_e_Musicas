@@ -1,5 +1,12 @@
 # Review #50 - Koloss
 
+### Koloss - Meshuggah
+
+### Faixa Favorita - Do Not Look Down
+
+![CAPA: Koloss](../CAPAS/Koloss.jpeg)
+---
+
 Meshuggah é pesado, é metal extremo, é revolucionário, a fama deles nem de longe reflete o impacto q esses caras tiveram no metal moderno atual, riffs pesados, compassos exóticos, gritos rasgantes e carisma explicam o q é esse colosso do metal.
 
 Esse é o Sétimo álbum de estúdio do meshuggah, e esse deve ser provavelmente o álbum mais pesado deles, um álbum muito maduro, os riffs são muito graves, a bateria é alucinante e muito técnica, claro, com os compassos q os caras usam n se espera menos.

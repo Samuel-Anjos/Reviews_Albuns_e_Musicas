@@ -1,5 +1,15 @@
 # Review #49 - Golden Hour pt.1 e pt.2
 
+### Golden Hour pt.1  /  Golden Hour pt.2 - Ateez
+
+### Faixa favorita Part I - WORK
+
+### Faixa favorita Part II - Ice On My Teeth
+
+![CAPA: Golden Hour pt.1](../CAPAS/Golden%20Hour%20Part.1.jpeg)
+![CAPA: Golden Hour pt.2](../CAPAS/Golden%20Hour%20Part.2.jpeg)
+---
+
 Me aprofundando um pouco mais no mundo do Kpop, a um tempo atrás descobri o ATEEZ, um grupo que me surpreendeu positivamente por misturar estilos bem diferenciados em suas músicas. Estamos aqui então pra analisar esses dois EP's esperando a parte 3, que sai daqui uns 2 dias.
 
 Pelo que vi bem por cima, n vi tantos full-lenghts, são mais ep's, isso é mais pela cultura de lançamento da coreia msm, mas foi meio chatinho procurar pq a organização do spotify é uma bosta colossal, mas o grupo tem 8 integrantes, depois falo mais sobre o q acho deles em si.

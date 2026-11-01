@@ -1,5 +1,13 @@
 # Review #51 - No Time to Bleed
 
+### No Time to Bleed - Suicide Silence
+
+### Faixa Favorita - Genocide
+
+![CAPA: No Time to Bleed](../CAPAS/No%20time%20to%20Bleed.jpeg)
+---
+
+
 Finalmente voltei pra mais uma review, e com um álbum que eu gosto bastante e me pergunto pq n fiz uma review dele antes. Por sinal, a primeira review que fiz foi do primeiro álbum deles, o The Cleansing, review essa q penso em refazer um dia.
 
 Eu tenho um apreço gigante pela banda, foi uma das primeiras do metal extremo q eu realmente me apaixonei e que me impressionei com os vocais (Rip Mitch Lucker). Gosto muito de além de serem mt técnicos e de certa forma meio pioneiros no estilo, eles terem uma identidade própria.

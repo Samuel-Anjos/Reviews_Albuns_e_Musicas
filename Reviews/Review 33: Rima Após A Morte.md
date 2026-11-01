@@ -15,13 +15,11 @@ N a toa, a trilogia "A divina Comédia" com o rap box, as melhores partes sempre
 
 Faixas favoritas: CORAÇÃO CIRÚRGICO, CONVERSO COM OS MORTOS, QUEIMA DE ARQUIVO e AS FLORES E O LOUCO.
 
-A introdução normalmente sempre é falada e n cantada, uma característica que percebi em alguns outros projetos do mesmo artista, acho esse o momento mais importante pq é o que vai decidir se a pessoa que tá ouvindo vai continuar ou sair dali, normalmente é a primeira opção q rola
+A introdução normalmente sempre é falada e n cantada, uma característica que percebi em alguns outros projetos do mesmo artista, acho esse o momento mais importante pq é o que vai decidir se a pessoa que tá ouvindo vai continuar ou sair dali, normalmente é a primeira opção q rola.
 
 Queima de arquivo é um puta tapa na cara dos políticos, principalmente o bolsonaro e mourão, o tema dela foi corona vírus então dá pra entender o motivo, outra faixa interessante foi Mensagem na Caverna onde fala sobre o mito de platão, um mito muito interessante da filosofia.
 
-Acho que a faixa que mais rouba a atenção tanto pela música em si quanto a mensagem que ela trás é As Flores e o Louco, uma mensagem sobre os mortos que é contada do inicio ao fim, Fabio Brazza me lembra um pouco Eduardo Taddeo (um cara que eu admiro pra krl no rap) +
-
-A diferença entre os dois na minha opinião é que o Edu é muito mais direto na suas letras, falando a verdade nua e crua (na minha opinião muito mais direto que racionais, apesar de gostar dos dois). Enquanto Fábio é um poeta que sabe muito bem o que suas letras passam.
+Acho que a faixa que mais rouba a atenção tanto pela música em si quanto a mensagem que ela trás é As Flores e o Louco, uma mensagem sobre os mortos que é contada do inicio ao fim, Fabio Brazza me lembra um pouco Eduardo Taddeo (um cara que eu admiro pra krl no rap) a diferença entre os dois na minha opinião é que o Edu é muito mais direto na suas letras, falando a verdade nua e crua (também muito mais direto que racionais, apesar de gostar dos dois). Enquanto Fábio é um poeta que sabe muito bem o que suas letras passam.
 
 Além do Fábio ser muito ligado a causas raciais o que é um assunto muito recorrente em suas músicas desde seus primeiro álbuns. Não só causas raciais mas também as causas feministas como nos seus ultimos álbuns "Mulheres Dias Virão".
 
